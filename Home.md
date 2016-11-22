@@ -4,4 +4,4 @@ Irgat is a mobile application where end users may find temporary jobs. Also on t
 
 [Irgat Use Case Diagram](https://github.com/ekrem6nel/Irgat/blob/documantation/IrgatUseCaseDiagram.svg)
 
-![](https://raw.githubusercontent.com/ekrem6nel/Irgat/documantation/IrgatUseCaseDiagram.svg)
+![](https://github.com/ekrem6nel/Irgat/blob/documantation/IrgatUseCaseDiagram.png)
