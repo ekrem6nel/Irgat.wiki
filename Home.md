@@ -26,5 +26,7 @@ Irgat is a mobile application where end users may find temporary jobs. Also on t
 
 
 Working hard until midnight :)
-![](https://github.com/ekrem6nel/Irgat/blob/documantation/IMG_20161123_222540.jpg)
+![](https://github.com/ekrem6nel/Irgat/blob/documantation/WhatsApp Image 2016-12-06 at 12.15.19 AM (1).jpeg)
 
+Godfather ;)
+![](https://github.com/ekrem6nel/Irgat/blob/documantation/WhatsApp Image 2016-12-06 at 12.15.19 AM (1).jpeg)
